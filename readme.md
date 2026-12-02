@@ -1,6 +1,8 @@
 # 🚗 Traffic Accident Hotspot Detection and Severity Prediction
 
-## 📌 Project Overview
+## 📌 Project Overview 
+
+
 
 Traffic Accident Hotspot Detection and Severity Prediction is a Machine Learning-based project that analyzes US traffic accident data to identify accident-prone geographical regions and predict accident severity.
 
